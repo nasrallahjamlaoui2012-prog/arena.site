@@ -1,0 +1,62 @@
+import { createContext, useContext, useEffect, useState, ReactNode } from "react";
+import { getCurrentUser, logOut as doLogOut, User } from "../lib/auth";
+
+interface Ctx {
+  user: User | null;
+  isAuthed: boolean;
+  refresh: () => void;
+  logOut: () => void;
+  openAuth: (mode?: "login" | "signup") => void;
+}
+
+const AuthContext = createContext<Ctx | null>(null);
+
+/** Event-driven auth state synced across components & tabs */
+export function AuthProvider({ children }: { children: ReactNode }) {
+  const [user, setUser] = useState<User | null>(() => getCurrentUser());
+  const [authOpen, setAuthOpen] = useState<null | "login" | "signup">(null);
+
+  useEffect(() => {
+    const refresh = () => setUser(getCurrentUser());
+    window.addEventListener("auth:change", refresh);
+    window.addEventListener("storage", refresh); // cross-tab
+    return () => {
+      window.removeEventListener("auth:change", refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, []);
+
+  const value: Ctx = {
+    user,
+    isAuthed: !!user,
+    refresh: () => setUser(getCurrentUser()),
+    logOut: () => doLogOut(),
+    openAuth: (mode = "login") => setAuthOpen(mode),
+  };
+
+  return (
+    <AuthContext.Provider value={value}>
+      {children}
+      <AuthModalMount mode={authOpen} onClose={() => setAuthOpen(null)} />
+    </AuthContext.Provider>
+  );
+}
+
+export function useAuth() {
+  const ctx = useContext(AuthContext);
+  if (!ctx) throw new Error("useAuth must be used inside AuthProvider");
+  return ctx;
+}
+
+/* Lazy-mounted to avoid circular import */
+import AuthModal from "../components/auth/AuthModal";
+
+function AuthModalMount({
+  mode,
+  onClose,
+}: {
+  mode: null | "login" | "signup";
+  onClose: () => void;
+}) {
+  return <AuthModal open={!!mode} initialMode={mode || "login"} onClose={onClose} />;
+}

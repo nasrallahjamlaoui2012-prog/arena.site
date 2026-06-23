@@ -1,0 +1,60 @@
+import { QuizQuestion } from "./tutorials";
+
+export const GLOBAL_PROGRAMMING_POOL: QuizQuestion[] = [
+  { question: "Qu'est-ce qu'un algorithme ?", options: ["Un langage", "Une suite d'instructions pour résoudre un problème", "Un serveur", "Une base de données"], correctIndex: 1, explanation: "Un algorithme est une méthode étape par étape pour résoudre un problème." },
+  { question: "Qu'est-ce qu'une variable ?", options: ["Un fichier", "Un espace nommé qui stocke une valeur", "Un écran", "Un bug"], correctIndex: 1, explanation: "Une variable permet de stocker une valeur pour la réutiliser ou la modifier." },
+  { question: "Qu'est-ce qu'une fonction ?", options: ["Un bloc de code réutilisable", "Une couleur", "Un navigateur", "Une image"], correctIndex: 0, explanation: "Une fonction regroupe des instructions et peut recevoir des paramètres puis retourner un résultat." },
+  { question: "Que signifie DRY ?", options: ["Don't Repeat Yourself", "Data Runs Yesterday", "Debug Really Yesterday", "Dynamic Render Yield"], correctIndex: 0, explanation: "DRY signifie éviter de dupliquer la même logique." },
+  { question: "Que signifie KISS ?", options: ["Keep It Simple, Stupid", "Key Input Server System", "Keep Internet Safe", "Kernel Interface Simple"], correctIndex: 0, explanation: "KISS recommande de garder les solutions simples." },
+  { question: "Qu'est-ce qu'un bug ?", options: ["Un comportement inattendu ou incorrect", "Une librairie", "Un style CSS", "Une base SQL"], correctIndex: 0, explanation: "Un bug est une erreur qui produit un comportement incorrect." },
+  { question: "Qu'est-ce que le debugging ?", options: ["Ajouter du CSS", "Chercher et corriger les erreurs", "Compiler", "Héberger"], correctIndex: 1, explanation: "Le debugging consiste à observer, localiser et corriger une erreur." },
+  { question: "Quel outil suit l'historique du code ?", options: ["Git", "Photoshop", "Excel", "FTP uniquement"], correctIndex: 0, explanation: "Git est un système de versioning." },
+  { question: "Qu'est-ce qu'un commit Git ?", options: ["Une sauvegarde/version du projet", "Une erreur", "Un serveur", "Une fonction"], correctIndex: 0, explanation: "Un commit enregistre un état du projet avec un message." },
+  { question: "Qu'est-ce qu'une API ?", options: ["Une interface entre programmes", "Une police", "Un format d'image", "Un antivirus"], correctIndex: 0, explanation: "Une API permet à des applications de communiquer." },
+  { question: "Que signifie HTTP ?", options: ["HyperText Transfer Protocol", "High Tech Text Program", "Home Tool Transfer Page", "Hyperlink Type Terminal Protocol"], correctIndex: 0, explanation: "HTTP est le protocole de transfert du web." },
+  { question: "Quelle méthode HTTP lit des données ?", options: ["GET", "POST", "DELETE", "PATCH"], correctIndex: 0, explanation: "GET récupère des données sans les modifier." },
+  { question: "Quelle méthode HTTP crée souvent une ressource ?", options: ["POST", "GET", "HEAD", "OPTIONS"], correctIndex: 0, explanation: "POST sert souvent à envoyer des données et créer une ressource." },
+  { question: "Que signifie HTTP 404 ?", options: ["Ressource introuvable", "Succès", "Erreur serveur", "Redirection"], correctIndex: 0, explanation: "404 Not Found indique que la ressource n'existe pas." },
+  { question: "Que signifie HTTP 500 ?", options: ["Erreur serveur", "Page trouvée", "Accès interdit", "Cache valide"], correctIndex: 0, explanation: "500 Internal Server Error indique un problème côté serveur." },
+  { question: "Qu'est-ce que JSON ?", options: ["Un format léger d'échange de données", "Un framework", "Une base de données", "Un langage graphique"], correctIndex: 0, explanation: "JSON est très utilisé pour échanger des données entre client et serveur." },
+  { question: "Qu'est-ce qu'une boucle ?", options: ["Une structure qui répète du code", "Une base de données", "Une image", "Une variable constante"], correctIndex: 0, explanation: "Une boucle répète un bloc de code." },
+  { question: "Qu'est-ce qu'une condition ?", options: ["Une instruction qui choisit entre plusieurs chemins", "Une couleur", "Un type d'image", "Un hébergeur"], correctIndex: 0, explanation: "Une condition exécute du code différent selon vrai/faux." },
+  { question: "Qu'est-ce qu'un tableau/array ?", options: ["Une collection ordonnée de valeurs", "Un fichier CSS", "Un navigateur", "Un serveur"], correctIndex: 0, explanation: "Un tableau stocke plusieurs valeurs dans un ordre précis." },
+  { question: "Dans beaucoup de langages, le premier index est :", options: ["0", "1", "-1", "10"], correctIndex: 0, explanation: "De nombreux langages commencent les index à 0." },
+  { question: "Qu'est-ce qu'un objet/dictionnaire ?", options: ["Une structure clé-valeur", "Une image", "Un terminal", "Une extension"], correctIndex: 0, explanation: "Un objet associe des clés à des valeurs." },
+  { question: "Qu'est-ce que la récursivité ?", options: ["Une fonction qui s'appelle elle-même", "Un fichier caché", "Une animation", "Une base SQL"], correctIndex: 0, explanation: "Une fonction récursive s'appelle elle-même." },
+  { question: "Pourquoi faut-il un cas d'arrêt en récursivité ?", options: ["Pour éviter des appels infinis", "Pour la couleur", "Pour compiler", "Pour le SEO"], correctIndex: 0, explanation: "Sans cas d'arrêt, la récursion ne se termine pas." },
+  { question: "Qu'est-ce que la complexité O(n) ?", options: ["Temps linéaire", "Temps constant", "Temps exponentiel", "Erreur"], correctIndex: 0, explanation: "O(n) signifie que le temps augmente avec la taille de l'entrée." },
+  { question: "Qu'est-ce que la complexité O(1) ?", options: ["Temps constant", "Temps linéaire", "Temps exponentiel", "Erreur"], correctIndex: 0, explanation: "O(1) signifie temps constant." },
+  { question: "Qu'est-ce qu'un test unitaire ?", options: ["Un test d'une petite unité de code", "Un test de couleur", "Un test de réseau", "Un test manuel seulement"], correctIndex: 0, explanation: "Un test unitaire vérifie une fonction ou petite unité isolée." },
+  { question: "Pourquoi écrire des tests ?", options: ["Pour détecter les régressions", "Pour ralentir", "Pour remplacer le code", "Pour cacher les bugs"], correctIndex: 0, explanation: "Les tests sécurisent les changements." },
+  { question: "Qu'est-ce qu'une dépendance ?", options: ["Une bibliothèque externe utilisée", "Une variable", "Une erreur", "Un commentaire"], correctIndex: 0, explanation: "Une dépendance est un package dont le projet a besoin." },
+  { question: "Qu'est-ce qu'un package manager ?", options: ["Un outil qui installe les dépendances", "Un navigateur", "Un serveur DNS", "Un compilateur CSS"], correctIndex: 0, explanation: "npm, pip, Composer ou Cargo gèrent les packages." },
+  { question: "Qu'est-ce que le refactoring ?", options: ["Améliorer la structure sans changer le comportement", "Réécrire en autre langage", "Supprimer tout", "Ajouter des bugs"], correctIndex: 0, explanation: "Refactorer améliore le code sans changer le résultat." },
+  { question: "Qu'est-ce qu'une faille XSS ?", options: ["Injection de script dans une page", "Erreur SQL", "Bug CSS", "Problème DNS"], correctIndex: 0, explanation: "XSS permet d'injecter du JavaScript malveillant." },
+  { question: "Qu'est-ce qu'une injection SQL ?", options: ["Injection de code SQL via entrées utilisateur", "Un index", "Un backup", "Un JOIN"], correctIndex: 0, explanation: "On l'évite avec des requêtes préparées." },
+  { question: "Qu'est-ce que la production ?", options: ["La version utilisée par les vrais utilisateurs", "Le brouillon", "Le local", "Le dossier images"], correctIndex: 0, explanation: "La production est la version live." },
+  { question: "Qu'est-ce qu'un staging ?", options: ["Une copie proche de production pour tester", "Le navigateur", "Le terminal", "Une image"], correctIndex: 0, explanation: "Staging sert à tester avant mise en production." },
+  { question: "Qu'est-ce qu'un déploiement ?", options: ["Mettre une application en ligne", "Écrire un commentaire", "Créer une variable", "Ouvrir VS Code"], correctIndex: 0, explanation: "Déployer rend une application disponible." },
+  { question: "Qu'est-ce que CI/CD ?", options: ["Intégration continue / déploiement continu", "Code interne / code distant", "CSS inline / CSS distant", "Aucune"], correctIndex: 0, explanation: "CI/CD automatise tests, build et déploiement." },
+  { question: "Qu'est-ce qu'un linter ?", options: ["Un outil qui signale des problèmes de code", "Un navigateur", "Une base", "Un langage"], correctIndex: 0, explanation: "Un linter détecte erreurs potentielles et incohérences de style." },
+  { question: "Qu'est-ce qu'un formatter ?", options: ["Un outil qui formate automatiquement le code", "Un serveur", "Un compiler", "Un bug"], correctIndex: 0, explanation: "Prettier, Black ou PHP-CS-Fixer formatent automatiquement." },
+  { question: "Qu'est-ce que l'encapsulation ?", options: ["Cacher les détails internes et exposer une interface claire", "Mettre du CSS", "Compresser", "Héberger"], correctIndex: 0, explanation: "Encapsulation = protéger l'intérieur et exposer une API claire." },
+  { question: "Qu'est-ce que l'immutabilité ?", options: ["Créer une nouvelle version au lieu de modifier directement", "Rendre tout privé", "Supprimer", "Compiler"], correctIndex: 0, explanation: "L'immutabilité facilite le suivi des changements." },
+  { question: "Qu'est-ce qu'une stack technique ?", options: ["L'ensemble des technologies d'un projet", "Un tableau", "Une pile d'assiettes", "Un bug"], correctIndex: 0, explanation: "Exemple : React + Node.js + PostgreSQL." },
+  { question: "Qu'est-ce qu'un framework ?", options: ["Un cadre avec conventions et outils", "Un fichier", "Une variable", "Un serveur"], correctIndex: 0, explanation: "Laravel, Django, Next.js ou Rails sont des frameworks." },
+  { question: "Qu'est-ce qu'une librairie ?", options: ["Un ensemble de fonctions/classes réutilisables", "Un framework strict", "Une base", "Un langage"], correctIndex: 0, explanation: "Une librairie est appelée par votre code." },
+  { question: "Qu'est-ce que le responsive design ?", options: ["Adapter l'interface aux tailles d'écran", "Répondre aux emails", "Optimiser SQL", "Écrire vite"], correctIndex: 0, explanation: "Responsive = mobile, tablette, desktop." },
+  { question: "Qu'est-ce que l'accessibilité web ?", options: ["Rendre le web utilisable par tous", "Mettre un mot de passe", "Rendre public", "Ajouter un menu"], correctIndex: 0, explanation: "Accessibilité = clavier, contrastes, lecteurs d'écran, structure sémantique." },
+];
+
+export function getGlobalQuestions(stepId: string, count: number): QuizQuestion[] {
+  let hash = 0;
+  for (let i = 0; i < stepId.length; i++) hash = (hash * 37 + stepId.charCodeAt(i)) | 0;
+  hash = Math.abs(hash);
+  const result: QuizQuestion[] = [];
+  for (let i = 0; i < count && i < GLOBAL_PROGRAMMING_POOL.length; i++) {
+    result.push(GLOBAL_PROGRAMMING_POOL[(hash + i) % GLOBAL_PROGRAMMING_POOL.length]);
+  }
+  return result;
+}
